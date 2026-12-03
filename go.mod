@@ -8,7 +8,7 @@ require (
 	github.com/IBM/ibm-cos-sdk-go v1.15.2
 	github.com/IBM/platform-services-go-sdk v0.103.6
 	github.com/briandowns/spinner v1.23.2
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/go-openapi/strfmt v0.27.4
 	github.com/golang-jwt/jwt/v5 v5.3.1
