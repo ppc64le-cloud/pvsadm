@@ -10,7 +10,7 @@ require (
 	github.com/briandowns/spinner v1.23.2
 	github.com/charmbracelet/huh v1.0.1
 	github.com/fsnotify/fsnotify v1.10.1
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.28.2
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/klauspost/pgzip v1.3.1
 	github.com/manifoldco/promptui v0.9.0
