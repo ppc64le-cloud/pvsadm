@@ -10,7 +10,7 @@ require (
 	github.com/briandowns/spinner v1.23.2
 	github.com/charmbracelet/huh v1.0.1
 	github.com/fsnotify/fsnotify v1.10.1
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.29.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/klauspost/pgzip v1.3.1
 	github.com/manifoldco/promptui v0.9.0
@@ -64,7 +64,7 @@ require (
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
 	github.com/go-playground/validator/v10 v10.30.5 // indirect
-	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
+	github.com/go-viper/mapstructure/v2 v2.6.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
